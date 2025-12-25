@@ -1,0 +1,30 @@
+flowchart TD
+    A[Début] --> B[Alimentation - Afraa]
+    B --> B1[Vérification montants alimentations]
+    B --> B2[Vérification fichiers banques]
+    B --> B3[Vérification fichiers SORT MAD & virements]
+
+    A --> C[Réseaux - Afraa]
+    C --> C1[Contrôle des versements]
+    C --> C2[Contrôle écarts de caisse & clôture]
+
+    A --> D[Contrôle trésorerie en devise - Ayoub]
+    D --> D1[Contrôle validations compensations outil tréso]
+    D --> D2[Contrôle RV MTO paramétré]
+    D --> D3[Rapprochement tickets négo vs crédités]
+    D --> D4[Contrôle P&L calculé Nouveau MO]
+    D --> D5[Vérification montants crédités en banque]
+
+    A --> E[Contrôle trésorerie en MAD - Ayoub]
+    E --> E1[Contrôler situation trésorerie arrêtée]
+    E --> E2[Contrôler dates valeur & conditions tarifaires]
+    E --> E3[Vérification cours settlement par partenaire]
+    E --> E4[Recontrôle situation trésorerie arrêtée]
+    E --> E5[Recontrôle dates valeur & conditions]
+
+    subgraph Legend [Processus clés]
+      B
+      C
+      D
+      E
+    end
